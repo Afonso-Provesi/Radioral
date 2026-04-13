@@ -1,0 +1,6 @@
+{
+  "watch_dir": "C:/Clineview/Exportacao",
+  "state_file": "%APPDATA%/RadioralMonitor/state.json",
+  "log_file": "%APPDATA%/RadioralMonitor/monitor.log",
+  "scan_interval": 30
+}

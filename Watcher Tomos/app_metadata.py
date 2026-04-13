@@ -1,0 +1,5 @@
+APP_NAME = "Radioral Monitor"
+APP_SLUG = "RadioralMonitor"
+APP_VERSION = "0.2.0"
+APP_COMPANY = "Radioral"
+APP_COPYRIGHT = "Radioral"

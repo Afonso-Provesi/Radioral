@@ -1,0 +1,6 @@
+{
+  "watch_dir": "$test_dir",
+  "state_file": "$test_dir/state.json",
+  "log_file": "$test_dir/monitor.log",
+  "scan_interval": 15
+}
